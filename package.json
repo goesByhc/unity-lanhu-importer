@@ -1,0 +1,16 @@
+﻿{
+  "name": "com.lanhu.unity-importer",
+  "version": "1.0.0",
+  "displayName": "Lanhu UI Importer",
+  "description": "将蓝湖(Lanhu)设计稿一键转换为 Unity UGUI 层级结构的 Editor 工具。支持 V1(PSD) / V2(Sketch) 双格式，自动创建 UI 节点、匹配精灵/字体、生成 Prefab 和 C# 脚本。",
+  "unity": "2020.3",
+  "dependencies": {
+    "com.unity.textmeshpro": "3.0.0"
+  },
+  "keywords": ["lanhu", "ui", "importer", "design", "ugui", "蓝湖"],
+  "author": {
+    "name": "LanhuImporter Contributors",
+    "url": "https://github.com/goesByhc/unity-lanhu-importer"
+  },
+  "license": "MIT"
+}
